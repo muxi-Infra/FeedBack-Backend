@@ -59,6 +59,7 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
+          provenance: false
           tags: ${{ secrets.ALIYUN_REGISTRY }}/${{ secrets.ALIYUN_NAMESPACE }}/${{ secrets.ALIYUN_REGISTRY_NAME_DEV }}:${{ needs.test.outputs.id }}
 
   deploy:
